@@ -174,20 +174,6 @@ Example output:
 
 ---
 
-## 🚧 Limitations & Next Steps
-
-Current version:
-- Uses synthetic data
-- Single forecasting model
-
-Possible extensions:
-- Multiple models comparison
-- Service level optimization
-- Cost-based KPI dashboard
-- Streamlit “Control Tower” app
-
----
-
 ## 📌 Key Takeaway
 
 This project shows that **AI in supply chain is not magic** — it is a structured process:
